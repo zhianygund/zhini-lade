@@ -1,0 +1,10 @@
+{
+  "name": "ژینی لادێ",
+  "short_name": "ژینی لادێ",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#17324a",
+  "theme_color": "#17324a",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
